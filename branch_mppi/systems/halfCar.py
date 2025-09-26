@@ -5,6 +5,7 @@ import jax
 import numpy as np
 import casadi as ca
 import functools
+from acados_template import AcadosModel
 
 class HalfCar(NonlinerSystem):
     '''
@@ -173,6 +174,7 @@ class HalfCar(NonlinerSystem):
         dxdt[2] = v*ca.tan(delta)/L
         # return ca.Function('ode', [state, control], [dxdt]), state, control
         return dxdt, state, control
+    
 
     def safe_mask(self, state: jnp.array, control: jnp.array):
         '''

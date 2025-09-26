@@ -174,3 +174,4 @@ cython_debug/
 *solver.out
 *jit_tmp*
 *tmp_casadi*
+*c_generated_code/
